@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                // Or ES2022 or ESNext
+    "module": "ESNext",                // 👈 Output native ESM (important)
+    "moduleResolution": "Node",        // Resolve like Node
+    "outDir": "dist",                  // Build output goes here
+    "rootDir": "src",                  // Your TypeScript source files
+    "esModuleInterop": true,          // Allow default import of CommonJS
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,                   // Optional: enables all strict checks
+    "skipLibCheck": true              // Skip .d.ts file checks (faster)
+  },
+  "include": ["src"],                 // All your .ts files inside /src
+  "exclude": ["node_modules", "dist"]
+}
